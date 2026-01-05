@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": "../../Js- basics"
+    },
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Calculator"
+  }
+}
